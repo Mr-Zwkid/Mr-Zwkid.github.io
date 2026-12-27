@@ -134,8 +134,7 @@ a:hover {
 .profile-photo {
     width: 100%;
     max-width: 220px;
-    aspect-ratio: 1 / 1;
-    object-fit: cover;
+    height: auto;
     border-radius: 8px;
     box-shadow: 0 10px 28px rgba(15, 31, 50, 0.12);
 }
