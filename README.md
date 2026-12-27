@@ -29,7 +29,7 @@
     |-- assets/
     |   |-- CV_WenkangZhang.pdf
     |   `-- img/
-    |       |-- avatar.png
+    |       |-- avatar.webp
     |       `-- ...
     |-- css/
     `-- js/
@@ -73,7 +73,7 @@ http://localhost:8000/
 头像文件路径：
 
 ```text
-static/assets/img/avatar.png
+static/assets/img/avatar.webp
 ```
 
 如果你已经替换了头像，但 `http://localhost:8000/` 里还是旧图，通常不是因为没构建，而是浏览器缓存了旧图片。
@@ -82,7 +82,7 @@ static/assets/img/avatar.png
 
 1. 先按 `Ctrl+F5` 强制刷新
 2. 或者开一个无痕窗口再访问一次
-3. 还不行的话，把图片文件改个名字，比如 `avatar-2026.png`，再同步修改 `index.html` 里的引用路径
+3. 还不行的话，把图片文件改个名字，比如 `avatar-2026.webp`，再同步修改 `index.html` 里的引用路径
 
 当前头像引用在：
 
